@@ -9,9 +9,9 @@
 
 **Idioma:** [English](README.md) | Português
 
-Suporte ao cliente da **TechStore**, uma varejista fictícia de eletrônicos no Brasil. Um **supervisor** LangGraph encaminha cada ticket para agentes de billing, logística ou conta. Esses agentes consultam **fatos de pedido no PostgreSQL**, recuperam **documentos de política via RAG** e aplicam **regras determinísticas** antes de qualquer reembolso ou cancelamento. O LLM não inventa o estado do pedido.
+A **TechStore**, varejista fictícia de eletrônicos no Brasil, precisa dizer quando o pedido chega a partir da linha real de envio, negar o reembolso que a política não permite e passar a mesma conversa a uma pessoa quando a automação não tem mandato.
 
-O produto é o **TechStore Support**: um Portal do Cliente para o comprador e um Console de Suporte para o agente humano.
+O **TechStore Support** é o Portal do Cliente para o comprador e o Console de Suporte para o atendente. Um supervisor LangGraph encaminha cada ticket. Os agentes leem o pedido no PostgreSQL, recuperam o procedimento por RAG e aplicam a regra em código antes de qualquer reembolso ou cancelamento.
 
 [Visão geral](#visão-geral) · [Funcionalidades](#funcionalidades) · [Arquitetura](#arquitetura) · [Capturas de tela](#capturas-de-tela) · [Como começar](#como-começar) · [Cenários de demo](#cenários-de-demo) · [API](#api) · [Estrutura do projeto](#estrutura-do-projeto) · [Testes](#testes) · [Deploy](#deploy)
 

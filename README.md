@@ -9,9 +9,9 @@
 
 **Language:** English | [Português](README.pt-BR.md)
 
-Customer support for **TechStore**, a fictional Brazilian electronics retailer. A LangGraph **supervisor** routes each ticket to billing, logistics, or account workers. Those workers look up **order facts in PostgreSQL**, retrieve **policy documents via RAG**, and run **deterministic rules** before any refund or cancellation. The LLM does not invent order state.
+**TechStore**, a fictional Brazilian electronics retailer, has to tell a shopper when the order arrives from the real shipment row, refuse a refund the policy does not allow, and hand the same thread to a person when the automation has no mandate.
 
-The product is **TechStore Support**: a Customer Portal for shoppers and a Support Console for human agents.
+**TechStore Support** is the Customer Portal for the shopper and the Support Console for the human agent. A LangGraph supervisor routes each ticket. The workers read the order in PostgreSQL, retrieve the procedure by RAG, and run the rule in code before any refund or cancellation.
 
 [Overview](#overview) · [Features](#features) · [Architecture](#architecture) · [Screenshots](#screenshots) · [Getting started](#getting-started) · [Demo scenarios](#demo-scenarios) · [API](#api) · [Project structure](#project-structure) · [Testing](#testing) · [Deployment](#deployment)
 
